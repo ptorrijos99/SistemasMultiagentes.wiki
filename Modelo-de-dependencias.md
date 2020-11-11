@@ -1,5 +1,3 @@
-### Modelo de Dependencias para el Cliente
-
 - **El Cliente depende del Monitor:**
    - Dcm1: El Cliente necesita que el Monitor le proporcione un ID único.
    - Dcm2: El Cliente necesita que el Monitor le proporcione una lista de tiendas conocidas.
